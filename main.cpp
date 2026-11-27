@@ -1,6 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
 int main(){
-    puts("Hello World!");
+    puts("Fuck u world!");
     return 0;
 }
